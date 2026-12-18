@@ -6906,9 +6906,9 @@ __metadata:
     cross-env: "npm:^10.0.0"
     jest: "npm:^30.0.2"
     jsdom: "npm:^26.0.0"
-    lucide: "npm:1.93.0"
-    lucide-react: "npm:1.93.0"
-    lucide-react-native: "npm:1.93.0"
+    lucide: "npm:1.94.0"
+    lucide-react: "npm:1.94.0"
+    lucide-react-native: "npm:1.94.0"
     nativewind: "npm:^4.1.23"
     react: "npm:^19.0.0"
     react-dom: "npm:^19.0.0"
@@ -6926,9 +6926,9 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"lucide-react-native@npm:1.93.0":
-  version: 1.93.0
-  resolution: "lucide-react-native@npm:1.93.0"
+"lucide-react-native@npm:1.94.0":
+  version: 1.94.0
+  resolution: "lucide-react-native@npm:1.94.0"
   peerDependencies:
     "@types/react": "*"
     react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
@@ -6937,27 +6937,27 @@ __metadata:
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10/8b016699472b9aa1c7e3bd4768d096dcd5abe37cc00d713636597c83c36007d9776098c0d61658c6f90915f7bfbd908d4b874846e793c98fbd2f475e3c4303e4
+  checksum: 10/ffed7f539a3b5c9576b632b6d901cb3ab6fb09af530b33001696e4fe2884f85052c2361f6cb3879f17ff63140a7320f3fcc94afa876a7b9808b0a3cfdd1da5b5
   languageName: node
   linkType: hard
 
-"lucide-react@npm:1.93.0":
-  version: 1.93.0
-  resolution: "lucide-react@npm:1.93.0"
+"lucide-react@npm:1.94.0":
+  version: 1.94.0
+  resolution: "lucide-react@npm:1.94.0"
   peerDependencies:
     "@types/react": "*"
     react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10/6e80d230ab624e33c652defdc7a0ce4b257b3e5280a0254755304c3f34899496cfd330dc4aefddfd68aec53b1c0fab12efc69adbaed0dc7864e255bdf487f850
+  checksum: 10/84febf4314d4c6e754a5960d5761e442c9bc5810b4e9950e45415e6f6dccf4453c560b28e8f1e41fb620f1c0fcea976432910b9048ec907be630801fd512ef49
   languageName: node
   linkType: hard
 
-"lucide@npm:1.93.0":
-  version: 1.93.0
-  resolution: "lucide@npm:1.93.0"
-  checksum: 10/c64cc98c99f2cef8b10178b35a0a3383f1d13cb92c9bd5d3df2e3d8078cc022a149b2f2fc81e70e6367b3af5dc0c00b4c7ee77016512ce0f49d171f0b0e20508
+"lucide@npm:1.94.0":
+  version: 1.94.0
+  resolution: "lucide@npm:1.94.0"
+  checksum: 10/42534c1d0db83667712ce0c4a6f69804a1672b1a7cd3ba3a5ea3650e8d76d7ee6e0d8b49526df8964832255d0b0950d164a748f195eea1bc0ceb15200b66f8de
   languageName: node
   linkType: hard
 
